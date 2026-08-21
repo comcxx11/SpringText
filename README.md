@@ -1,3 +1,5 @@
+
+
 # SpringText
 
 [![Language](https://img.shields.io/badge/Swift-4%20%26%205-orange.svg)]()
@@ -33,7 +35,7 @@ lbl_num1.text(num: 1000000000)
 Default currency symbol is `dollor` sign `$`
 ```swift
 lblAmount.setCurrency(symbol: "￦")
-lblAmount.text(num:192398, showCurrency:true)
+lblAmount.text(num:192398)
 ```
 
 ## Installation
